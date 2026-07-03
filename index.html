@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>2026 HR AFTER AI FORUM · 컨퍼런스 학습 노트</title>
+<meta name="description" content="2026 HR AFTER AI FORUM 8개 세션의 슬라이드와 녹취를 재구성한 매거진형 학습 노트 모음.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@400;500;600;700&family=IBM+Plex+Sans+KR:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg:#0a0a12; --panel:#12121d; --rule:#26263a;
+    --ink:#f3f2fb; --ink-soft:#c2c0d6; --ink-muted:#8a88a6;
+    --accent:#8b7dff;
+  }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  html { scroll-behavior:smooth; }
+  body {
+    background:var(--bg); color:var(--ink);
+    font-family:'IBM Plex Sans KR',sans-serif; font-size:16px; line-height:1.7;
+    -webkit-font-smoothing:antialiased;
+  }
+  a { color:inherit; text-decoration:none; }
+
+  /* HERO */
+  .hero {
+    position:relative; overflow:hidden;
+    padding:96px 24px 72px;
+    background:
+      radial-gradient(1200px 500px at 15% -10%, rgba(91,91,214,0.35), transparent 60%),
+      radial-gradient(1000px 500px at 90% 0%, rgba(13,115,119,0.30), transparent 55%),
+      linear-gradient(180deg,#0d0d18 0%,#0a0a12 100%);
+    border-bottom:1px solid var(--rule);
+  }
+  .hero::before {
+    content:''; position:absolute; inset:0;
+    background-image:radial-gradient(rgba(255,255,255,0.05) 1px, transparent 1px);
+    background-size:22px 22px; -webkit-mask-image:linear-gradient(180deg,#000,transparent 80%);
+            mask-image:linear-gradient(180deg,#000,transparent 80%);
+  }
+  .hero-inner { max-width:1040px; margin:0 auto; position:relative; z-index:1; }
+  .badge {
+    display:inline-block; padding:5px 15px; border-radius:20px;
+    background:rgba(255,255,255,0.07); border:1px solid rgba(255,255,255,0.16);
+    font-family:'JetBrains Mono',monospace; font-size:11.5px; letter-spacing:0.18em;
+    color:var(--ink-soft); margin-bottom:26px;
+  }
+  .hero h1 {
+    font-family:'Noto Serif KR',serif; font-weight:700; letter-spacing:-0.02em;
+    font-size:clamp(34px,6.5vw,68px); line-height:1.08; margin-bottom:20px;
+  }
+  .hero h1 .g {
+    background:linear-gradient(100deg,#a5b4fc,#5eead4 55%,#fda4af);
+    -webkit-background-clip:text; background-clip:text; color:transparent;
+  }
+  .hero p.lead {
+    font-size:clamp(15px,2.2vw,18.5px); color:var(--ink-soft);
+    max-width:660px; line-height:1.75; margin-bottom:36px;
+  }
+  .hero-meta {
+    display:flex; flex-wrap:wrap; gap:14px 34px; padding-top:26px;
+    border-top:1px solid var(--rule);
+  }
+  .meta { font-size:13px; color:var(--ink-muted); }
+  .meta strong { display:block; color:var(--ink); font-size:15px; font-weight:600; margin-bottom:1px;
+    font-family:'JetBrains Mono',monospace; letter-spacing:0.02em; }
+
+  /* GRID */
+  .wrap { max-width:1040px; margin:0 auto; padding:0 24px; }
+  .sec-label {
+    display:flex; align-items:center; gap:14px;
+    font-family:'JetBrains Mono',monospace; font-size:11.5px; letter-spacing:0.2em;
+    text-transform:uppercase; color:var(--ink-muted);
+    margin:64px 0 26px;
+  }
+  .sec-label::after { content:''; flex:1; height:1px; background:var(--rule); }
+  .grid { display:grid; grid-template-columns:repeat(2,1fr); gap:18px; }
+  .card {
+    position:relative; display:flex; flex-direction:column;
+    background:var(--panel); border:1px solid var(--rule); border-radius:16px;
+    padding:26px 26px 22px; overflow:hidden;
+    transition:transform .18s ease, border-color .18s ease, box-shadow .18s ease;
+  }
+  .card::before {
+    content:''; position:absolute; top:0; left:0; right:0; height:3px;
+    background:linear-gradient(90deg,var(--ac),var(--ac2));
+  }
+  .card::after {
+    content:''; position:absolute; right:-60px; top:-60px; width:180px; height:180px;
+    background:radial-gradient(circle, color-mix(in srgb, var(--ac) 22%, transparent) 0%, transparent 70%);
+    opacity:0; transition:opacity .25s ease;
+  }
+  .card:hover { transform:translateY(-4px); border-color:color-mix(in srgb, var(--ac) 55%, var(--rule));
+    box-shadow:0 18px 40px rgba(0,0,0,0.4); }
+  .card:hover::after { opacity:1; }
+  .card-top { display:flex; align-items:center; justify-content:space-between; margin-bottom:16px; position:relative; z-index:1; }
+  .card-num { font-family:'JetBrains Mono',monospace; font-size:11px; letter-spacing:0.16em; color:var(--ac2); font-weight:500; }
+  .card-cat { font-size:11.5px; color:var(--ink-muted); padding:3px 11px; border:1px solid var(--rule); border-radius:20px; }
+  .card-title {
+    font-family:'Noto Serif KR',serif; font-weight:700; font-size:22px; line-height:1.32;
+    letter-spacing:-0.01em; margin-bottom:12px; color:var(--ink); position:relative; z-index:1;
+  }
+  .card-hook { font-size:14px; color:var(--ink-soft); line-height:1.65; margin-bottom:22px; flex:1; position:relative; z-index:1; }
+  .card-foot { display:flex; flex-wrap:wrap; align-items:baseline; gap:4px 10px; padding-top:16px; border-top:1px solid var(--rule); position:relative; z-index:1; }
+  .card-speaker { font-weight:600; font-size:14.5px; color:var(--ink); }
+  .card-org { font-size:12.5px; color:var(--ink-muted); }
+  .card-go { margin-left:auto; font-family:'JetBrains Mono',monospace; font-size:12px; color:var(--ac2); white-space:nowrap; }
+
+  /* ABOUT */
+  .about {
+    margin:80px 0 0; padding:34px 32px; border:1px solid var(--rule); border-radius:16px;
+    background:linear-gradient(180deg, rgba(255,255,255,0.02), transparent);
+  }
+  .about h3 { font-family:'Noto Serif KR',serif; font-size:20px; margin-bottom:12px; }
+  .about p { font-size:14px; color:var(--ink-soft); line-height:1.8; }
+  .about p + p { margin-top:10px; }
+  .about .tag { color:var(--ink-muted); font-family:'JetBrains Mono',monospace; font-size:12px; }
+
+  /* FOOTER */
+  footer { max-width:1040px; margin:56px auto 64px; padding:26px 24px 0; border-top:1px solid var(--rule);
+    display:flex; flex-wrap:wrap; gap:8px 20px; justify-content:space-between;
+    font-family:'JetBrains Mono',monospace; font-size:11.5px; color:var(--ink-muted); letter-spacing:0.06em; }
+
+  @media (max-width:720px) {
+    .grid { grid-template-columns:1fr; }
+    .hero { padding:72px 20px 52px; }
+    .wrap { padding:0 20px; }
+  }
+</style>
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-inner">
+      <span class="badge">CONFERENCE NOTES · 2026</span>
+      <h1>2026 <span class="g">HR AFTER AI</span><br>FORUM 학습 노트</h1>
+      <p class="lead">AI 이후의 HR을 묻는 8개의 세션. 각 발표의 슬라이드와 현장 녹취를 매거진형 노트로 재구성했습니다. 카드를 눌러 세션별 노트를 열어보세요.</p>
+      <div class="hero-meta">
+        <div class="meta"><strong>2026.07.01</strong>포럼 개최일</div>
+        <div class="meta"><strong>08 SESSIONS</strong>전체 세션</div>
+        <div class="meta"><strong>이유진</strong>노트 작성</div>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <div class="sec-label">Sessions</div>
+    <div class="grid">
+      <a class="card" href="01_비바리퍼블리카_김판성.html" style="--ac:#2563eb;--ac2:#7dd3fc">
+        <div class="card-top">
+          <span class="card-num">SESSION 01</span>
+          <span class="card-cat">조직 · 문화</span>
+        </div>
+        <h2 class="card-title">AI 시대, 인재를 끌어당기는 조직</h2>
+        <p class="card-hook">AI라는 파도 위에 구성원 전체를 올리는 법 — 토스의 AI Surf Day</p>
+        <div class="card-foot">
+          <span class="card-speaker">김판성</span>
+          <span class="card-org">비바리퍼블리카(토스) HR 부문장</span>
+          <span class="card-go">노트 열기 &rarr;</span>
+        </div>
+      </a>
+      <a class="card" href="02_모티프테크놀러지스_임정환.html" style="--ac:#4f46e5;--ac2:#a5b4fc">
+        <div class="card-top">
+          <span class="card-num">SESSION 02</span>
+          <span class="card-cat">HR테크 · 에이전트</span>
+        </div>
+        <h2 class="card-title">HR 테크 시장이 Agentic AI로 재편될 때</h2>
+        <p class="card-hook">왜 우리 회사엔 아직 'AI 직원'이 없을까 — 기술이 아니라 운영의 문제</p>
+        <div class="card-foot">
+          <span class="card-speaker">임정환</span>
+          <span class="card-org">모티프테크놀러지스 CEO</span>
+          <span class="card-go">노트 열기 &rarr;</span>
+        </div>
+      </a>
+      <a class="card" href="03_ACG_정진우.html" style="--ac:#059669;--ac2:#a7f3d0">
+        <div class="card-top">
+          <span class="card-num">SESSION 03</span>
+          <span class="card-cat">피플 애널리틱스</span>
+        </div>
+        <h2 class="card-title">AI와 HR을 연결하는 People Analytics</h2>
+        <p class="card-hook">우리 회사만의 인재 기준은 우리만 만들 수 있다 — 23만 명의 데이터</p>
+        <div class="card-foot">
+          <span class="card-speaker">정진우</span>
+          <span class="card-org">ACG 대표</span>
+          <span class="card-go">노트 열기 &rarr;</span>
+        </div>
+      </a>
+      <a class="card" href="04_현대제철_한충석.html" style="--ac:#b45309;--ac2:#fcd34d">
+        <div class="card-top">
+          <span class="card-num">SESSION 04</span>
+          <span class="card-cat">제조업 HR</span>
+        </div>
+        <h2 class="card-title">제조업 HR이 AI를 만났을 때</h2>
+        <p class="card-hook">AI는 머리를, 로봇은 몸을 — 자동화를 넘어 문화의 힘으로</p>
+        <div class="card-foot">
+          <span class="card-speaker">한충석</span>
+          <span class="card-org">현대제철 책임매니저</span>
+          <span class="card-go">노트 열기 &rarr;</span>
+        </div>
+      </a>
+      <a class="card" href="05_EY컨설팅_오일구.html" style="--ac:#0d7377;--ac2:#5eead4">
+        <div class="card-top">
+          <span class="card-num">SESSION 05</span>
+          <span class="card-cat">HR 전략 · 컨설팅</span>
+        </div>
+        <h2 class="card-title">AI 시대, 달라진 HR의 역할</h2>
+        <p class="card-hook">AI의 본질은 생산성이 아니라 '일의 구조 변화' — HR은 Work Orchestrator</p>
+        <div class="card-foot">
+          <span class="card-speaker">오일구</span>
+          <span class="card-org">EY컨설팅 People Consulting 상무</span>
+          <span class="card-go">노트 열기 &rarr;</span>
+        </div>
+      </a>
+      <a class="card" href="06_한국IBM_정정선.html" style="--ac:#1d4ed8;--ac2:#93c5fd">
+        <div class="card-top">
+          <span class="card-num">SESSION 06</span>
+          <span class="card-cat">HR DX 사례</span>
+        </div>
+        <h2 class="card-title">AI + HR, 위기를 기회로 만드는 청사진</h2>
+        <p class="card-hook">25% 예산 삭감의 위기에서 자동처리율 80%까지 — IBM의 10년</p>
+        <div class="card-foot">
+          <span class="card-speaker">정정선</span>
+          <span class="card-org">한국IBM 인사부 상무</span>
+          <span class="card-go">노트 열기 &rarr;</span>
+        </div>
+      </a>
+      <a class="card" href="07_포스코인재창조원_이덕현.html" style="--ac:#9f1239;--ac2:#fda4af">
+        <div class="card-top">
+          <span class="card-num">SESSION 07</span>
+          <span class="card-cat">인재육성 · HRD</span>
+        </div>
+        <h2 class="card-title">AI 시대, 다시 그린 인재상</h2>
+        <p class="card-hook">교육을 넘어, 성장이 작동하는 체계로 — Growth Operating Model</p>
+        <div class="card-foot">
+          <span class="card-speaker">이덕현</span>
+          <span class="card-org">포스코인재창조원 리더</span>
+          <span class="card-go">노트 열기 &rarr;</span>
+        </div>
+      </a>
+      <a class="card" href="08_SK하이닉스_염우선.html" style="--ac:#5b5bd6;--ac2:#c4b5fd">
+        <div class="card-top">
+          <span class="card-num">SESSION 08</span>
+          <span class="card-cat">리더십</span>
+        </div>
+        <h2 class="card-title">AI 시대에도 변하지 않는 리더십의 본질</h2>
+        <p class="card-hook">시대마다 이름은 달라도 본질은 그대로 — 성과·영향력·의미를 만드는 리더</p>
+        <div class="card-foot">
+          <span class="card-speaker">염우선</span>
+          <span class="card-org">SK하이닉스 SKMS실천팀 TL</span>
+          <span class="card-go">노트 열기 &rarr;</span>
+        </div>
+      </a>
+    </div>
+
+    <section class="about">
+      <h3>이 노트에 대하여</h3>
+      <p>각 노트는 발표 슬라이드 이미지와 현장 녹취를 토대로 핵심 메시지·사례·인용·수치를 재구성한 학습 기록입니다. 모든 이미지는 파일에 내장(base64)되어 있어 오프라인에서도 그대로 열립니다.</p>
+      <p class="tag">Noto Serif KR × IBM Plex Sans KR × JetBrains Mono · 세션별 컬러 톤 구분</p>
+    </section>
+  </main>
+
+  <footer>
+    <span>2026 HR AFTER AI FORUM · 학습 노트</span>
+    <span>작성: 이유진 · 2026</span>
+  </footer>
+</body>
+</html>
